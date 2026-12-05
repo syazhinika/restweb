@@ -1,0 +1,71 @@
+Home.css
+body {
+    background-color:antiquewhite;
+    background-image: url("background\ img.png");
+    background-position: center;
+    color:saddlebrown;
+    font-size: 18px;
+}
+.header {
+    background-color:peachpuff;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 97%;
+    padding: 10px;
+}
+.header a {
+    color: maroon;
+    text-decoration: none;
+    margin: 10px;
+}
+.head-child1 {
+    text-align: left;
+}
+.head-child2 {
+    text-align: right;
+}
+.container {
+    margin-top: 80px;
+}
+.title {
+    background-color:bisque;
+    color: saddlebrown;
+    text-align: center;
+    padding: 25px;
+    margin: 20px;
+    border: 2px solid peru;
+}
+.quote-box {
+    color: ivory;
+    font-size: 22px;
+    text-align: center;
+    padding: 10px;
+}
+.offer-box {
+    background-color: transparent;
+    color: red;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    border: none;
+}
+.about {
+    color: ivory;
+    text-align: center;
+    padding: 20px;
+}
+h2 {
+    color: saddlebrown;
+}
+h3 {
+    color: green;
+}
+footer {
+    background-color: sienna;
+    color: ivory;
+    text-align: center;
+    padding: 10px;
+}
